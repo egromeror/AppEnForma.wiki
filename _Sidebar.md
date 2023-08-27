@@ -1,3 +1,6 @@
+### Glosario
+* Glosario
+***
 ### Modelo conceptual
 * [Modelo conceptual](Modelo-conceptual)
 ***
